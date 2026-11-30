@@ -1,0 +1,242 @@
+{
+  "airport": "EPKK",
+  "fetch_time_utc": "2026-11-30 09:45:48 UTC",
+  "reports": [
+    {
+      "icao": "EPKK",
+      "type": "ARRIVAL",
+      "info_letter": "A",
+      "issue_time": "0656Z",
+      "time": "0655Z",
+      "runway": "25",
+      "approach": "EXP G ARR FOR ILS APCH FOR RWY 25; AFTER DEP CONTACT APCH 121 DECIMAL 075",
+      "transition_level": "80",
+      "wind": "040 DEG, 3 KT",
+      "visibility": "CAVOK",
+      "clouds": "CAVOK",
+      "weather": null,
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1035",
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "0655Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 040 DEG, 3 KT",
+          "direction_deg": 40,
+          "variable_direction": false,
+          "speed_kt": 3
+        },
+        "cavok": true,
+        "qnh_hpa": 1035
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPKK ATIS A"
+        },
+        {
+          "key": "time",
+          "text": "TIME 0655"
+        },
+        {
+          "key": "approach",
+          "text": "EXP G ARR FOR ILS APCH FOR RWY 25"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 25 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "RUNWAY WIDTH 50 M"
+        },
+        {
+          "key": "other",
+          "text": "RWY WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY CHEMICALLY TREATED"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "other",
+          "text": "ATC CLR VIA DATALINK OR CONTACT DELIVERY"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 040 DEG, 3 KT"
+        },
+        {
+          "key": "cavok",
+          "text": "CAVOK"
+        },
+        {
+          "key": "other",
+          "text": "T MS 10, DP MS 12"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1035"
+        },
+        {
+          "key": "approach",
+          "text": "AFTER DEP CONTACT APCH 121 DECIMAL 075"
+        },
+        {
+          "key": "other",
+          "text": "END OF ATIS A Departure ATIS 2026-11-27 05:21 UTC"
+        }
+      ],
+      "raw_text": "EPKK ARR ATIS A 0656Z EPKK ATIS A. TIME 0655. EXP G ARR FOR ILS APCH FOR RWY 25. RWY 25 RCC 5, 5, 5. RUNWAY WIDTH 50 M. RWY WET. RWY CHEMICALLY TREATED. RWY REPORT END. TRANSITION LEVEL 80. ATC CLR VIA DATALINK OR CONTACT DELIVERY. WIND 040 DEG, 3 KT. CAVOK. T MS 10, DP MS 12. QNH 1035. AFTER DEP CONTACT APCH 121 DECIMAL 075. END OF ATIS A Departure ATIS 2026-11-27 05:21 UTC"
+    },
+    {
+      "icao": "EPKK",
+      "type": "DEPARTURE",
+      "info_letter": "T",
+      "issue_time": "0514Z",
+      "time": "0514Z",
+      "runway": "07",
+      "approach": "EXP H ARR FOR RNP APCH FOR RWY 07; AFTER DEP CONTACT APCH 121 DECIMAL 075",
+      "transition_level": "80",
+      "wind": "060 DEG, 13 KT",
+      "visibility": "TDZ 1600 M",
+      "clouds": "SCT 700 FT, CLD BKN 1200 FT",
+      "weather": "WX MOD SN, BR",
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1018",
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "0514Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 060 DEG, 13 KT",
+          "direction_deg": 60,
+          "variable_direction": false,
+          "speed_kt": 13
+        },
+        "visibility": {
+          "raw": "VIS TDZ 1600 M",
+          "meters": 1600,
+          "or_more": false
+        },
+        "weather": "WX MOD SN, BR",
+        "clouds": {
+          "raw": "CLD SCT 700 FT, CLD BKN 1200 FT",
+          "layers": [
+            {
+              "cover": "SCT",
+              "base_ft": 700
+            },
+            {
+              "cover": "BKN",
+              "base_ft": 1200
+            }
+          ]
+        },
+        "qnh_hpa": 1018
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPKK ATIS T"
+        },
+        {
+          "key": "time",
+          "text": "TIME 0514"
+        },
+        {
+          "key": "approach",
+          "text": "EXP H ARR FOR RNP APCH FOR RWY 07"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 07 RCC 3, 3, 3"
+        },
+        {
+          "key": "other",
+          "text": "RUNWAY WIDTH 45 M"
+        },
+        {
+          "key": "other",
+          "text": "WET SNOW"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "other",
+          "text": "ATC CLR VIA DATALINK OR CONTACT TOWER"
+        },
+        {
+          "key": "other",
+          "text": "TWY C"
+        },
+        {
+          "key": "other",
+          "text": "D"
+        },
+        {
+          "key": "other",
+          "text": "B 6"
+        },
+        {
+          "key": "other",
+          "text": "CLSD"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 060 DEG, 13 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 1600 M"
+        },
+        {
+          "key": "weather",
+          "text": "WX MOD SN, BR"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD SCT 700 FT, CLD BKN 1200 FT"
+        },
+        {
+          "key": "other",
+          "text": "T MS 2, DP MS 3"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1018"
+        },
+        {
+          "key": "approach",
+          "text": "AFTER DEP CONTACT APCH 121 DECIMAL 075"
+        },
+        {
+          "key": "other",
+          "text": "END OF ATIS T METAR METAR EPKK 300700Z 05003KT CAVOK M10/M12 Q1035 TAF TAF EPKK 300530Z 3006/0106 04005KT CAVOK PROB40 0101/0106 4000 BR"
+        }
+      ],
+      "raw_text": "EPKK DEP ATIS T 0514Z EPKK ATIS T. TIME 0514. EXP H ARR FOR RNP APCH FOR RWY 07. RWY 07 RCC 3, 3, 3. RUNWAY WIDTH 45 M. WET SNOW. RWY REPORT END. TRANSITION LEVEL 80. ATC CLR VIA DATALINK OR CONTACT TOWER. TWY C. D. B 6. CLSD. WIND 060 DEG, 13 KT. VIS TDZ 1600 M. WX MOD SN, BR. CLD SCT 700 FT, CLD BKN 1200 FT. T MS 2, DP MS 3. QNH 1018. AFTER DEP CONTACT APCH 121 DECIMAL 075. END OF ATIS T METAR METAR EPKK 300700Z 05003KT CAVOK M10/M12 Q1035 TAF TAF EPKK 300530Z 3006/0106 04005KT CAVOK PROB40 0101/0106 4000 BR"
+    }
+  ]
+}
