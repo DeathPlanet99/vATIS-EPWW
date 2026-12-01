@@ -1,0 +1,226 @@
+{
+  "airport": "EPWA",
+  "fetch_time_utc": "2026-11-30 09:45:48 UTC",
+  "reports": [
+    {
+      "icao": "EPWA",
+      "type": "ARRIVAL",
+      "info_letter": "M",
+      "issue_time": "0901Z",
+      "time": "0900Z",
+      "runway": "11",
+      "approach": "EXP N ARR ILS Y APCH FOR RWY 11",
+      "transition_level": "80",
+      "wind": "150 DEG, 9 KT",
+      "visibility": "CAVOK",
+      "clouds": "CAVOK",
+      "weather": null,
+      "temperature": "-5",
+      "dewpoint": "-9",
+      "altimeter": "QNH 1037",
+      "trend": "NOSIG",
+      "remarks": "CAUTION; BIRD ACT",
+      "complete": true,
+      "details": {
+        "observation_time": "0900Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 150 DEG, 9 KT",
+          "direction_deg": 150,
+          "variable_direction": false,
+          "speed_kt": 9
+        },
+        "cavok": true,
+        "temperature_c": -5,
+        "dewpoint_c": -9,
+        "qnh_hpa": 1037,
+        "trend": "NOSIG"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA ARR M"
+        },
+        {
+          "key": "time",
+          "text": "TIME 0900"
+        },
+        {
+          "key": "approach",
+          "text": "EXP N ARR ILS Y APCH FOR RWY 11"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 11 RCC 6, 5, 6"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 150 DEG, 9 KT"
+        },
+        {
+          "key": "cavok",
+          "text": "CAVOK"
+        },
+        {
+          "key": "temperature",
+          "text": "T MS 5"
+        },
+        {
+          "key": "dewpoint",
+          "text": "DP MS 9"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1037"
+        },
+        {
+          "key": "trend",
+          "text": "NOSIG"
+        },
+        {
+          "key": "remark",
+          "text": "CAUTION"
+        },
+        {
+          "key": "remark",
+          "text": "BIRD ACT"
+        }
+      ],
+      "raw_text": "EPWA ARR ATIS M 0901Z EPWA ARR M. TIME 0900. EXP N ARR ILS Y APCH FOR RWY 11. RWY 11 RCC 6, 5, 6. 2ND PART, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 150 DEG, 9 KT. CAVOK. T MS 5. DP MS 9. QNH 1037. NOSIG. CAUTION. BIRD ACT. END OF EPWA ARR M"
+    },
+    {
+      "icao": "EPWA",
+      "type": "DEPARTURE",
+      "info_letter": "Q",
+      "issue_time": "0931Z",
+      "time": "0930Z",
+      "runway": "15, 11",
+      "approach": null,
+      "transition_level": "80",
+      "wind": "150 DEG, 11 KT",
+      "visibility": "CAVOK",
+      "clouds": "CAVOK",
+      "weather": null,
+      "temperature": "-4",
+      "dewpoint": "-9",
+      "altimeter": "QNH 1037",
+      "trend": "NOSIG",
+      "remarks": "REPORT READY FOR START UP ON DELIVERY 1; 2; 1 DECIMAL 6; 0; 5 CAUTION; BIRD ACT",
+      "complete": true,
+      "details": {
+        "observation_time": "0930Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 150 DEG, 11 KT",
+          "direction_deg": 150,
+          "variable_direction": false,
+          "speed_kt": 11
+        },
+        "cavok": true,
+        "temperature_c": -4,
+        "dewpoint_c": -9,
+        "qnh_hpa": 1037,
+        "trend": "NOSIG"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA DEP Q"
+        },
+        {
+          "key": "time",
+          "text": "TIME 0930"
+        },
+        {
+          "key": "runway",
+          "text": "DEP RWY 15"
+        },
+        {
+          "key": "runway",
+          "text": "ARR RWY 11, EXP N ARR ILS Y"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 15 RCC 5, 5, 6"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 150 DEG, 11 KT"
+        },
+        {
+          "key": "cavok",
+          "text": "CAVOK"
+        },
+        {
+          "key": "temperature",
+          "text": "T MS 4"
+        },
+        {
+          "key": "dewpoint",
+          "text": "DP MS 9"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1037"
+        },
+        {
+          "key": "trend",
+          "text": "NOSIG"
+        },
+        {
+          "key": "remark",
+          "text": "REPORT READY FOR START UP ON DELIVERY 1"
+        },
+        {
+          "key": "remark",
+          "text": "2"
+        },
+        {
+          "key": "remark",
+          "text": "1 DECIMAL 6"
+        },
+        {
+          "key": "remark",
+          "text": "0"
+        },
+        {
+          "key": "remark",
+          "text": "5 CAUTION"
+        },
+        {
+          "key": "remark",
+          "text": "BIRD ACT"
+        }
+      ],
+      "raw_text": "EPWA DEP ATIS Q 0931Z EPWA DEP Q. TIME 0930. DEP RWY 15. ARR RWY 11, EXP N ARR ILS Y. RWY 15 RCC 5, 5, 6. 1ST PART, WET. 2ND PART, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 150 DEG, 11 KT. CAVOK. T MS 4. DP MS 9. QNH 1037. NOSIG. REPORT READY FOR START UP ON DELIVERY 1. 2. 1 DECIMAL 6. 0. 5 CAUTION. BIRD ACT. END OF EPWA DEP Q"
+    }
+  ]
+}

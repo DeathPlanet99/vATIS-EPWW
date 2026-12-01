@@ -1,0 +1,198 @@
+{
+  "airport": "EPWA",
+  "fetch_time_utc": "2026-11-29 18:45:22 UTC",
+  "reports": [
+    {
+      "icao": "EPWA",
+      "type": "ARRIVAL",
+      "info_letter": "F",
+      "issue_time": "1801Z",
+      "time": "1800Z",
+      "runway": "11",
+      "approach": "EXP N ARR ILS Z APCH FOR RWY 11",
+      "transition_level": "80",
+      "wind": "120 DEG, 11 KT",
+      "visibility": "CAVOK",
+      "clouds": "CAVOK",
+      "weather": null,
+      "temperature": "-4",
+      "dewpoint": "-8",
+      "altimeter": "QNH 1038",
+      "trend": "NOSIG",
+      "remarks": "CAUTION; BIRD ACT",
+      "complete": true,
+      "details": {
+        "observation_time": "1800Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 120 DEG, 11 KT",
+          "direction_deg": 120,
+          "variable_direction": false,
+          "speed_kt": 11
+        },
+        "cavok": true,
+        "temperature_c": -4,
+        "dewpoint_c": -8,
+        "qnh_hpa": 1038,
+        "trend": "NOSIG"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA ARR F"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1800"
+        },
+        {
+          "key": "approach",
+          "text": "EXP N ARR ILS Z APCH FOR RWY 11"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 120 DEG, 11 KT"
+        },
+        {
+          "key": "cavok",
+          "text": "CAVOK"
+        },
+        {
+          "key": "temperature",
+          "text": "T MS 4"
+        },
+        {
+          "key": "dewpoint",
+          "text": "DP MS 8"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1038"
+        },
+        {
+          "key": "trend",
+          "text": "NOSIG"
+        },
+        {
+          "key": "remark",
+          "text": "CAUTION"
+        },
+        {
+          "key": "remark",
+          "text": "BIRD ACT"
+        }
+      ],
+      "raw_text": "EPWA ARR ATIS F 1801Z EPWA ARR F. TIME 1800. EXP N ARR ILS Z APCH FOR RWY 11. TRANSITION LEVEL 80. WIND 120 DEG, 11 KT. CAVOK. T MS 4. DP MS 8. QNH 1038. NOSIG. CAUTION. BIRD ACT. END OF EPWA ARR F"
+    },
+    {
+      "icao": "EPWA",
+      "type": "DEPARTURE",
+      "info_letter": "W",
+      "issue_time": "1831Z",
+      "time": "1830Z",
+      "runway": "15, 11",
+      "approach": null,
+      "transition_level": "80",
+      "wind": "130 DEG, 11 KT",
+      "visibility": "CAVOK",
+      "clouds": "CAVOK",
+      "weather": null,
+      "temperature": "-4",
+      "dewpoint": "-8",
+      "altimeter": "QNH 1038",
+      "trend": "NOSIG",
+      "remarks": "REPORT READY FOR START UP ON DELIVERY 1; 2; 1 DECIMAL 6; 0; 5 CAUTION; BIRD ACT",
+      "complete": true,
+      "details": {
+        "observation_time": "1830Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 130 DEG, 11 KT",
+          "direction_deg": 130,
+          "variable_direction": false,
+          "speed_kt": 11
+        },
+        "cavok": true,
+        "temperature_c": -4,
+        "dewpoint_c": -8,
+        "qnh_hpa": 1038,
+        "trend": "NOSIG"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA DEP W"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1830"
+        },
+        {
+          "key": "runway",
+          "text": "DEP RWY 15"
+        },
+        {
+          "key": "runway",
+          "text": "ARR RWY 11, EXP N ARR ILS Z"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 130 DEG, 11 KT"
+        },
+        {
+          "key": "cavok",
+          "text": "CAVOK"
+        },
+        {
+          "key": "temperature",
+          "text": "T MS 4"
+        },
+        {
+          "key": "dewpoint",
+          "text": "DP MS 8"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1038"
+        },
+        {
+          "key": "trend",
+          "text": "NOSIG"
+        },
+        {
+          "key": "remark",
+          "text": "REPORT READY FOR START UP ON DELIVERY 1"
+        },
+        {
+          "key": "remark",
+          "text": "2"
+        },
+        {
+          "key": "remark",
+          "text": "1 DECIMAL 6"
+        },
+        {
+          "key": "remark",
+          "text": "0"
+        },
+        {
+          "key": "remark",
+          "text": "5 CAUTION"
+        },
+        {
+          "key": "remark",
+          "text": "BIRD ACT"
+        }
+      ],
+      "raw_text": "EPWA DEP ATIS W 1831Z EPWA DEP W. TIME 1830. DEP RWY 15. ARR RWY 11, EXP N ARR ILS Z. TRANSITION LEVEL 80. WIND 130 DEG, 11 KT. CAVOK. T MS 4. DP MS 8. QNH 1038. NOSIG. REPORT READY FOR START UP ON DELIVERY 1. 2. 1 DECIMAL 6. 0. 5 CAUTION. BIRD ACT. END OF EPWA DEP W"
+    }
+  ]
+}
