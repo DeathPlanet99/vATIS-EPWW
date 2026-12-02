@@ -1,0 +1,173 @@
+{
+  "airport": "EPPO",
+  "fetch_time_utc": "2026-12-02 09:31:39 UTC",
+  "reports": [
+    {
+      "icao": "EPPO",
+      "type": "ARRIVAL",
+      "info_letter": "D",
+      "issue_time": "2035Z",
+      "time": "2034Z",
+      "runway": "28",
+      "approach": "EXP M ARR ILS Y APCH FOR RWY 28",
+      "transition_level": "80",
+      "wind": "190 DEG, 6 KT",
+      "visibility": "TDZ 10 KM OR MORE",
+      "clouds": "SCT 2500 FT",
+      "weather": null,
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1031",
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "2034Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 190 DEG, 6 KT",
+          "direction_deg": 190,
+          "variable_direction": false,
+          "speed_kt": 6
+        },
+        "visibility": {
+          "raw": "VIS TDZ 10 KM OR MORE",
+          "meters": 10000,
+          "or_more": true
+        },
+        "clouds": {
+          "raw": "CLD SCT 2500 FT",
+          "layers": [
+            {
+              "cover": "SCT",
+              "base_ft": 2500
+            }
+          ]
+        },
+        "qnh_hpa": 1031
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPPO ATIS D"
+        },
+        {
+          "key": "time",
+          "text": "TIME 2034"
+        },
+        {
+          "key": "approach",
+          "text": "EXP M ARR ILS Y APCH FOR RWY 28"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 190 DEG, 6 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 10 KM OR MORE"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD SCT 2500 FT"
+        },
+        {
+          "key": "other",
+          "text": "T MS 1, DP MS 4"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1031"
+        },
+        {
+          "key": "other",
+          "text": "DATALINK DEP CLR AVAILABLE OR CONTACT TOWER 119 DECIMAL 980"
+        },
+        {
+          "key": "other",
+          "text": "END OF INFO D Departure ATIS 2026-12-02 04:46 UTC"
+        }
+      ],
+      "raw_text": "EPPO ARR ATIS D 2035Z EPPO ATIS D. TIME 2034. EXP M ARR ILS Y APCH FOR RWY 28. TRANSITION LEVEL 80. WIND 190 DEG, 6 KT. VIS TDZ 10 KM OR MORE. CLD SCT 2500 FT. T MS 1, DP MS 4. QNH 1031. DATALINK DEP CLR AVAILABLE OR CONTACT TOWER 119 DECIMAL 980. END OF INFO D Departure ATIS 2026-12-02 04:46 UTC"
+    },
+    {
+      "icao": "EPPO",
+      "type": "DEPARTURE",
+      "info_letter": "V",
+      "issue_time": "0425Z",
+      "time": "0425Z",
+      "runway": "28",
+      "approach": "EXP M ARR ILS Y APCH FOR RWY 28",
+      "transition_level": "80",
+      "wind": "160 DEG, 4 KT",
+      "visibility": "CAVOK",
+      "clouds": "CAVOK",
+      "weather": null,
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1030",
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "0425Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 160 DEG, 4 KT",
+          "direction_deg": 160,
+          "variable_direction": false,
+          "speed_kt": 4
+        },
+        "cavok": true,
+        "qnh_hpa": 1030
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPPO ATIS V"
+        },
+        {
+          "key": "time",
+          "text": "TIME 0425"
+        },
+        {
+          "key": "approach",
+          "text": "EXP M ARR ILS Y APCH FOR RWY 28"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 160 DEG, 4 KT"
+        },
+        {
+          "key": "cavok",
+          "text": "CAVOK"
+        },
+        {
+          "key": "other",
+          "text": "T MS 6, DP MS 8"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1030"
+        },
+        {
+          "key": "other",
+          "text": "DATALINK DEP CLR AVAILABLE OR CONTACT TOWER 119 DECIMAL 980"
+        },
+        {
+          "key": "other",
+          "text": "END OF INFO V METAR METAR EPPO 012030Z 19006KT 9999 OVC025 M01/M04 Q1031 TAF TAF EPPO 011730Z 0118/0218 17006KT 9999 OVC022"
+        }
+      ],
+      "raw_text": "EPPO DEP ATIS V 0425Z EPPO ATIS V. TIME 0425. EXP M ARR ILS Y APCH FOR RWY 28. TRANSITION LEVEL 80. WIND 160 DEG, 4 KT. CAVOK. T MS 6, DP MS 8. QNH 1030. DATALINK DEP CLR AVAILABLE OR CONTACT TOWER 119 DECIMAL 980. END OF INFO V METAR METAR EPPO 012030Z 19006KT 9999 OVC025 M01/M04 Q1031 TAF TAF EPPO 011730Z 0118/0218 17006KT 9999 OVC022"
+    }
+  ]
+}
