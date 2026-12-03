@@ -1,0 +1,126 @@
+{
+  "airport": "EPWA",
+  "fetch_time_utc": "2026-12-03 12:00:43 UTC",
+  "reports": [
+    {
+      "icao": "EPWA",
+      "type": "ARRIVAL",
+      "info_letter": "K",
+      "issue_time": "1158Z",
+      "time": "1156Z",
+      "runway": "33",
+      "approach": "EXP U ARR ILS X APCH FOR RWY 33",
+      "transition_level": null,
+      "wind": null,
+      "visibility": null,
+      "clouds": null,
+      "weather": null,
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": null,
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "1156Z"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA ARR K"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1156"
+        },
+        {
+          "key": "approach",
+          "text": "EXP U ARR ILS X APCH FOR RWY 33"
+        },
+        {
+          "key": "other",
+          "text": "LOW VIS PROC IN OPS"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 33 RCC 3, 3, 3, DOWNGRADED"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART 100 %, FROST"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART 100 %, FROST"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART 100 %, BookFlights Departure ATIS 2026-12-03 11:53 UTC"
+        }
+      ],
+      "raw_text": "EPWA ARR ATIS K 1158Z EPWA ARR K. TIME 1156. EXP U ARR ILS X APCH FOR RWY 33. LOW VIS PROC IN OPS. RWY 33 RCC 3, 3, 3, DOWNGRADED. 1ST PART 100 %, FROST. 2ND PART 100 %, FROST. 3RD PART 100 %, BookFlights Departure ATIS 2026-12-03 11:53 UTC"
+    },
+    {
+      "icao": "EPWA",
+      "type": "DEPARTURE",
+      "info_letter": "T",
+      "issue_time": "1131Z",
+      "time": "1131Z",
+      "runway": "29, 33",
+      "approach": null,
+      "transition_level": null,
+      "wind": null,
+      "visibility": null,
+      "clouds": null,
+      "weather": null,
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": null,
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "1131Z"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA DEP T"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1131"
+        },
+        {
+          "key": "runway",
+          "text": "DEP RWY 29"
+        },
+        {
+          "key": "runway",
+          "text": "ARR RWY 33, EXP U ARR ILS X-RAY"
+        },
+        {
+          "key": "other",
+          "text": "LOW VIS PROC IN OPS"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 29 RCC 3, 3, 3, DOWNGRADED"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART 100 %, FROST"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART 100 %, FROST"
+        },
+        {
+          "key": "other",
+          "text": "3RD METAR METAR EPWA 031130Z 28008KT 1200 R33/1600D -FZDZ BR OVC002 M00/M00 Q1032 BECMG NSW TAF TAF EPWA 031130Z 0312/0412 28008KT 1400 BR OVC003 TEMPO 0312/0320 1800 BR PROB40 0312/0402 0700 FG BKN001 OVC002 BECMG 0402/0404 0600 FZFG OVC001 PROB40 0402/0408 0300 FZFG TEMPO 0409/0412 1200 BR BKN002"
+        }
+      ],
+      "raw_text": "EPWA DEP ATIS T 1131Z EPWA DEP T. TIME 1131. DEP RWY 29. ARR RWY 33, EXP U ARR ILS X-RAY. LOW VIS PROC IN OPS. RWY 29 RCC 3, 3, 3, DOWNGRADED. 1ST PART 100 %, FROST. 2ND PART 100 %, FROST. 3RD METAR METAR EPWA 031130Z 28008KT 1200 R33/1600D -FZDZ BR OVC002 M00/M00 Q1032 BECMG NSW TAF TAF EPWA 031130Z 0312/0412 28008KT 1400 BR OVC003 TEMPO 0312/0320 1800 BR PROB40 0312/0402 0700 FG BKN001 OVC002 BECMG 0402/0404 0600 FZFG OVC001 PROB40 0402/0408 0300 FZFG TEMPO 0409/0412 1200 BR BKN002"
+    }
+  ]
+}
