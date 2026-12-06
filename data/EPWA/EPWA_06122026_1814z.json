@@ -1,0 +1,288 @@
+{
+  "airport": "EPWA",
+  "fetch_time_utc": "2026-12-06 19:13:33 UTC",
+  "reports": [
+    {
+      "icao": "EPWA",
+      "type": "ARRIVAL",
+      "info_letter": "H",
+      "issue_time": "1814Z",
+      "time": "1814Z",
+      "runway": "33",
+      "approach": "EXP U ARR ILS Z APCH FOR RWY 33",
+      "transition_level": "80",
+      "wind": "340 DEG, 7 KT, VRB BTN 300 AND 360 DEG",
+      "visibility": "TDZ 9 KM",
+      "clouds": "OVC 500 FT",
+      "weather": null,
+      "temperature": "-2",
+      "dewpoint": "-3",
+      "altimeter": "QNH 1037",
+      "trend": "TREND TEMPO FBL FZDZ, CLD BKN 400 FT",
+      "remarks": "CAUTION; BIRD ACT; MOD ICING REPORTED BLW 3000 FT",
+      "complete": true,
+      "details": {
+        "observation_time": "1814Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 340 DEG, 7 KT, VRB BTN 300 AND 360 DEG",
+          "direction_deg": 340,
+          "variable_direction": false,
+          "speed_kt": 7
+        },
+        "visibility": {
+          "raw": "VIS TDZ 9 KM",
+          "meters": 9000,
+          "or_more": false
+        },
+        "clouds": {
+          "raw": "CLD OVC 500 FT",
+          "layers": [
+            {
+              "cover": "OVC",
+              "base_ft": 500
+            }
+          ]
+        },
+        "temperature_c": -2,
+        "dewpoint_c": -3,
+        "qnh_hpa": 1037,
+        "trend": "TREND TEMPO FBL FZDZ, CLD BKN 400 FT"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA ARR H"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1814"
+        },
+        {
+          "key": "approach",
+          "text": "EXP U ARR ILS Z APCH FOR RWY 33"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 33 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 340 DEG, 7 KT, VRB BTN 300 AND 360 DEG"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 9 KM"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD OVC 500 FT"
+        },
+        {
+          "key": "temperature",
+          "text": "T MS 2"
+        },
+        {
+          "key": "dewpoint",
+          "text": "DP MS 3"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1037"
+        },
+        {
+          "key": "other",
+          "text": "REFZDZ"
+        },
+        {
+          "key": "trend",
+          "text": "TREND TEMPO FBL FZDZ, CLD BKN 400 FT"
+        },
+        {
+          "key": "remark",
+          "text": "CAUTION"
+        },
+        {
+          "key": "remark",
+          "text": "BIRD ACT"
+        },
+        {
+          "key": "remark",
+          "text": "MOD ICING REPORTED BLW 3000 FT"
+        }
+      ],
+      "raw_text": "EPWA ARR ATIS H 1814Z EPWA ARR H. TIME 1814. EXP U ARR ILS Z APCH FOR RWY 33. RWY 33 RCC 5, 5, 5. 1ST PART, WET. 2ND PART, WET. 3RD PART, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 340 DEG, 7 KT, VRB BTN 300 AND 360 DEG. VIS TDZ 9 KM. CLD OVC 500 FT. T MS 2. DP MS 3. QNH 1037. REFZDZ. TREND TEMPO FBL FZDZ, CLD BKN 400 FT. CAUTION. BIRD ACT. MOD ICING REPORTED BLW 3000 FT. END OF EPWA ARR H"
+    },
+    {
+      "icao": "EPWA",
+      "type": "DEPARTURE",
+      "info_letter": "S",
+      "issue_time": "1855Z",
+      "time": "1855Z",
+      "runway": "29, 33",
+      "approach": null,
+      "transition_level": "80",
+      "wind": "330 DEG, 8 KT",
+      "visibility": "MID 7 KM",
+      "clouds": "OVC 400 FT",
+      "weather": null,
+      "temperature": "-2",
+      "dewpoint": "-2",
+      "altimeter": "QNH 1037",
+      "trend": "TREND TEMPO CLD BKN 400 FT",
+      "remarks": "MOD ICING REPORTED BLW ALT 3000 FT; REPORT READY FOR START UP ON DELIVERY 1; 2; 1 DECIMAL 6; 0; 5; CAUTION; BIRD ACT",
+      "complete": true,
+      "details": {
+        "observation_time": "1855Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 330 DEG, 8 KT",
+          "direction_deg": 330,
+          "variable_direction": false,
+          "speed_kt": 8
+        },
+        "visibility": {
+          "raw": "VIS MID 7 KM",
+          "meters": 7000,
+          "or_more": false
+        },
+        "clouds": {
+          "raw": "CLD OVC 400 FT",
+          "layers": [
+            {
+              "cover": "OVC",
+              "base_ft": 400
+            }
+          ]
+        },
+        "temperature_c": -2,
+        "dewpoint_c": -2,
+        "qnh_hpa": 1037,
+        "trend": "TREND TEMPO CLD BKN 400 FT"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA DEP S"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1855"
+        },
+        {
+          "key": "runway",
+          "text": "DEP RWY 29"
+        },
+        {
+          "key": "runway",
+          "text": "ARR RWY 33, EXP U ARR ILS Z"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 29 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 330 DEG, 8 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS MID 7 KM"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD OVC 400 FT"
+        },
+        {
+          "key": "temperature",
+          "text": "T MS 2"
+        },
+        {
+          "key": "dewpoint",
+          "text": "DP MS 2"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1037"
+        },
+        {
+          "key": "trend",
+          "text": "TREND TEMPO CLD BKN 400 FT"
+        },
+        {
+          "key": "remark",
+          "text": "MOD ICING REPORTED BLW ALT 3000 FT"
+        },
+        {
+          "key": "remark",
+          "text": "REPORT READY FOR START UP ON DELIVERY 1"
+        },
+        {
+          "key": "remark",
+          "text": "2"
+        },
+        {
+          "key": "remark",
+          "text": "1 DECIMAL 6"
+        },
+        {
+          "key": "remark",
+          "text": "0"
+        },
+        {
+          "key": "remark",
+          "text": "5"
+        },
+        {
+          "key": "remark",
+          "text": "CAUTION"
+        },
+        {
+          "key": "remark",
+          "text": "BIRD ACT"
+        }
+      ],
+      "raw_text": "EPWA DEP ATIS S 1855Z EPWA DEP S. TIME 1855. DEP RWY 29. ARR RWY 33, EXP U ARR ILS Z. RWY 29 RCC 5, 5, 5. 1ST PART, WET. 2ND PART, WET. 3RD PART, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 330 DEG, 8 KT. VIS MID 7 KM. CLD OVC 400 FT. T MS 2. DP MS 2. QNH 1037. TREND TEMPO CLD BKN 400 FT. MOD ICING REPORTED BLW ALT 3000 FT. REPORT READY FOR START UP ON DELIVERY 1. 2. 1 DECIMAL 6. 0. 5. CAUTION. BIRD ACT. END OF EPWA DEP S"
+    }
+  ]
+}
