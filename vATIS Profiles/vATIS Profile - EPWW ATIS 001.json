@@ -1,7 +1,7 @@
 {
   "name": "EPWW ATIS 001",
   "isNameOverridden": true,
-  "id": "03b6dd30-f10f-41fa-ba28-31aa581fa490",
+  "id": "45a8b8f7-7bbc-41eb-9bb7-f808234e2775",
   "updateUrl": "https://raw.githubusercontent.com/DeathPlanet99/vATIS-EPWW/refs/heads/main/vATIS Profiles/vATIS%20Profile%20-%20EPWW%20ATIS%20001.json",
   "updateSerial": 2026112600,
   "stations": [
@@ -150,7 +150,7 @@
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km} KM",
               "voice": "{km} kilometers"
             },
             {
@@ -2639,7 +2639,7 @@
           "text": "RCC 5, 5, 5. \r\n1ST PART DRY SNOW, \r\n2ND PART DRY SNOW, \r\n3RD PART DRY SNOW. RWY REPORT END.",
           "ordinal": 2,
           "separatorAfter": ".",
-          "weatherCondition": "weather INCLUDES SN OR weather INCLUDES SHSN OR weather INCLUDES BLSN",
+          "weatherCondition": "(weather INCLUDES SN OR weather INCLUDES SHSN OR weather INCLUDES BLSN) AND NOT (weather INCLUDES SHRA OR weather INCLUDES RA OR weather INCLUDES DZ OR weather INCLUDES TSRA)",
           "enabled": true
         },
         {
@@ -2815,7 +2815,7 @@
             },
             {
               "fromMeters": 4996,
-              "text": "{raw}",
+              "text": "{km} KM",
               "voice": "{km} kilometers"
             },
             {
@@ -5304,7 +5304,7 @@
           "text": "RCC 5, 5, 5. \r\n1ST PART DRY SNOW, \r\n2ND PART DRY SNOW, \r\n3RD PART DRY SNOW. RWY REPORT END.",
           "ordinal": 2,
           "separatorAfter": ".",
-          "weatherCondition": "weather INCLUDES SN OR weather INCLUDES SHSN OR weather INCLUDES BLSN",
+          "weatherCondition": "(weather INCLUDES SN OR weather INCLUDES SHSN OR weather INCLUDES BLSN) AND NOT (weather INCLUDES SHRA OR weather INCLUDES RA OR weather INCLUDES DZ OR weather INCLUDES TSRA)",
           "enabled": true
         },
         {
@@ -5528,7 +5528,7 @@
             },
             {
               "fromMeters": 4996,
-              "text": "{raw} M",
+              "text": "{km} KM",
               "voice": "{km} kilometers"
             },
             {
@@ -7680,7 +7680,7 @@
           "name": "07",
           "airportConditions": "",
           "notams": "",
-          "template": "EPKK [ATIS_CODE]\r\n[TIME].\r\nEXP H ARR FOR RNP APCH FOR RWY 07.\r\nDEP RWY 07.\r\nRWY 07 [ARPT_COND].\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "EPKK [ATIS_CODE]\r\n[TIME].\r\nEXP H ARR FOR RNP APCH FOR RWY 07.\r\nDEP RWY 07.\r\nRWY 07 [ARPT_COND]\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -7697,7 +7697,7 @@
           "name": "25",
           "airportConditions": "",
           "notams": "",
-          "template": "EPKK [ATIS_CODE]\r\n[TIME].\r\nEXP G ARR FOR ILS APCH FOR RWY 25.\r\nDEP RWY 25.\r\nRWY 25 [ARPT_COND].\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "EPKK [ATIS_CODE]\r\n[TIME].\r\nEXP G ARR FOR ILS APCH FOR RWY 25.\r\nDEP RWY 25.\r\nRWY 25 [ARPT_COND]\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -7891,7 +7891,7 @@
           "enabled": true
         },
         {
-          "text": "RWY REPORT END",
+          "text": "RWY REPORT END.",
           "ordinal": 4,
           "separatorAfter": ". ",
           "enabled": true
@@ -8124,7 +8124,7 @@
             },
             {
               "fromMeters": 4996,
-              "text": "{raw} M",
+              "text": "{km} KM",
               "voice": "{km} kilometers"
             },
             {
@@ -10275,7 +10275,7 @@
           "name": "29",
           "airportConditions": "",
           "notams": "",
-          "template": "EPGD [ATIS_CODE]\r\n[TIME].\r\nEXP T ARR ILS APCH FOR RWY 29.\r\nDEP RWY 29.\r\nRWY 29 [ARPT_COND].\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "EPGD [ATIS_CODE]\r\n[TIME].\r\nEXP T ARR ILS APCH FOR RWY 29.\r\nDEP RWY 29.\r\nRWY 29 [ARPT_COND]\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -10291,7 +10291,7 @@
           "name": "11",
           "airportConditions": "",
           "notams": "",
-          "template": "EPGD [ATIS_CODE]\r\n[TIME].\r\nEXP R ARR RNP APCH FOR RWY 11.\r\nDEP RWY 11.\r\nRWY 11 [ARPT_COND].\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "EPGD [ATIS_CODE]\r\n[TIME].\r\nEXP R ARR RNP APCH FOR RWY 11.\r\nDEP RWY 11.\r\nRWY 11 [ARPT_COND]\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -10307,7 +10307,7 @@
           "name": "11VOR",
           "airportConditions": "",
           "notams": "",
-          "template": "EPGD [ATIS_CODE]\r\n[TIME].\r\nEXP R ARR VOR APCH FOR RWY 11.\r\nDEP RWY 11.\r\nRWY 11 [ARPT_COND].\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "EPGD [ATIS_CODE]\r\n[TIME].\r\nEXP R ARR VOR APCH FOR RWY 11.\r\nDEP RWY 11.\r\nRWY 11 [ARPT_COND]\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -10501,7 +10501,7 @@
           "enabled": true
         },
         {
-          "text": "RWY REPORT END",
+          "text": "RWY REPORT END.",
           "ordinal": 4,
           "separatorAfter": ". ",
           "enabled": true
@@ -10524,7 +10524,7 @@
           "enabled": true
         },
         {
-          "text": "LVP",
+          "text": "LVP.",
           "ordinal": 8,
           "separatorAfter": ".",
           "weatherCondition": "ceiling <= 300ft OR rvr < 550m",
@@ -10720,7 +10720,7 @@
             },
             {
               "fromMeters": 4996,
-              "text": "{raw} M",
+              "text": "{km} KM",
               "voice": "{km} kilometers"
             },
             {
@@ -12871,7 +12871,7 @@
           "name": "28ILSy",
           "airportConditions": "",
           "notams": "",
-          "template": "EPPO [ATIS_CODE]\r\n[TIME].\r\nEXP M ARR ILS Y APCH FOR RWY 28.\r\nDEP RWY 28.\r\n[ARPT_COND].\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "EPPO [ATIS_CODE]\r\n[TIME].\r\nEXP M ARR ILS Y APCH FOR RWY 28.\r\nDEP RWY 28.\r\n[ARPT_COND]\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -12887,7 +12887,7 @@
           "name": "10",
           "airportConditions": "",
           "notams": "",
-          "template": "EPPO [ATIS_CODE]\r\n[TIME].\r\nEXP T ARR RNP APCH FOR RWY 10.\r\nDEP RWY 10.\r\n[ARPT_COND].\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "EPPO [ATIS_CODE]\r\n[TIME].\r\nEXP T ARR RNP APCH FOR RWY 10.\r\nDEP RWY 10.\r\n[ARPT_COND]\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -12903,7 +12903,7 @@
           "name": "28ILSz",
           "airportConditions": "",
           "notams": "",
-          "template": "EPPO [ATIS_CODE]\r\n[TIME].\r\nEXP M ARR ILS Z APCH FOR RWY 28.\r\nDEP RWY 28.\r\n[ARPT_COND].\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "EPPO [ATIS_CODE]\r\n[TIME].\r\nEXP M ARR ILS Z APCH FOR RWY 28.\r\nDEP RWY 28.\r\n[ARPT_COND]\r\n[TL]\r\n[WIND].\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP], [DEW]\r\n[PRESSURE]\r\n[RECENT_WX]\r\n[TREND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -13076,7 +13076,7 @@
         {
           "pattern": "%",
           "text": "%",
-          "voice": "PERCENTS"
+          "voice": "PERCENT"
         }
       ],
       "airportConditionDefinitions": [
@@ -13102,7 +13102,7 @@
           "enabled": true
         },
         {
-          "text": "RWY REPORT END",
+          "text": "RWY REPORT END.",
           "ordinal": 4,
           "separatorAfter": ". ",
           "enabled": true
@@ -13111,7 +13111,7 @@
           "text": "",
           "ordinal": 5,
           "newLineOnly": true,
-          "enabled": true
+          "enabled": false
         },
         {
           "text": "CAUTION: POSSIBLE GPS JAMMING AND SPOOFING",
@@ -13159,7 +13159,7 @@
           "enabled": true
         },
         {
-          "text": "DATALINK DEP CLR AVAILABLE OR CONTACT\r\nTOWR 119.980.",
+          "text": "DATALINK DEP CLR AVAILABLE OR CONTACT\r\nTOWER 119.980.",
           "ordinal": 5,
           "onlineCondition": "EPPO_*TWR AND NOT (EPPO_*GND OR EPPO_*DEL)",
           "enabled": true
