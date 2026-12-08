@@ -7920,7 +7920,7 @@
         {
           "text": "ATC CLR AVAILABLE VIA DATALINK OR CONTACT GROUND.",
           "ordinal": 2,
-          "onlineCondition": "EPKK_*GND ANT NOT EPKK_*DEL",
+          "onlineCondition": "EPKK_*GND AND NOT EPKK_*DEL",
           "enabled": true
         },
         {
@@ -10527,7 +10527,7 @@
           "text": "LVP.",
           "ordinal": 8,
           "separatorAfter": ".",
-          "weatherCondition": "ceiling <= 300ft OR rvr < 550m",
+          "weatherCondition": "ceiling < 200ft OR rvr < 550m",
           "enabled": true
         }
       ],
@@ -13128,7 +13128,7 @@
           "text": "LVP.",
           "ordinal": 8,
           "separatorAfter": ".",
-          "weatherCondition": "ceiling <= 300ft OR rvr < 550m",
+          "weatherCondition": "ceiling < 200ft OR rvr < 550m",
           "enabled": true
         }
       ],
