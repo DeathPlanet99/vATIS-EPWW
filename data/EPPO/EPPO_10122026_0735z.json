@@ -1,0 +1,257 @@
+{
+  "airport": "EPPO",
+  "fetch_time_utc": "2026-12-10 08:33:33 UTC",
+  "reports": [
+    {
+      "icao": "EPPO",
+      "type": "ARRIVAL",
+      "info_letter": "D",
+      "issue_time": "0735Z",
+      "time": "0735Z",
+      "runway": "28",
+      "approach": "EXP M ARR ILS Y APCH FOR RWY 28",
+      "transition_level": "80",
+      "wind": "260 DEG, 8 KT",
+      "visibility": "TDZ 2500 M",
+      "clouds": "OVC 250 FT",
+      "weather": "WX BR",
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1004",
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "0735Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 260 DEG, 8 KT",
+          "direction_deg": 260,
+          "variable_direction": false,
+          "speed_kt": 8
+        },
+        "visibility": {
+          "raw": "VIS TDZ 2500 M",
+          "meters": 2500,
+          "or_more": false
+        },
+        "weather": "WX BR",
+        "clouds": {
+          "raw": "CLD OVC 250 FT",
+          "layers": [
+            {
+              "cover": "OVC",
+              "base_ft": 250
+            }
+          ]
+        },
+        "qnh_hpa": 1004
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPPO ATIS D"
+        },
+        {
+          "key": "time",
+          "text": "TIME 0735"
+        },
+        {
+          "key": "approach",
+          "text": "EXP M ARR ILS Y APCH FOR RWY 28"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 28 CONDITION REPORT AT 0415"
+        },
+        {
+          "key": "other",
+          "text": "RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 260 DEG, 8 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 2500 M"
+        },
+        {
+          "key": "weather",
+          "text": "WX BR"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD OVC 250 FT"
+        },
+        {
+          "key": "other",
+          "text": "T 3, DP 3"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1004"
+        },
+        {
+          "key": "other",
+          "text": "DATALINK DEP CLR AVAILABLE OR CONTACT TOWER 119 DECIMAL 980"
+        },
+        {
+          "key": "other",
+          "text": "END OF INFO D Departure ATIS 2026-12-03 06:17 UTC"
+        }
+      ],
+      "raw_text": "EPPO ARR ATIS D 0735Z EPPO ATIS D. TIME 0735. EXP M ARR ILS Y APCH FOR RWY 28. RWY 28 CONDITION REPORT AT 0415. RCC 5, 5, 5. 1ST PART 100 %, WET. 2ND PART 100 %, WET. 3RD PART 100 %, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 260 DEG, 8 KT. VIS TDZ 2500 M. WX BR. CLD OVC 250 FT. T 3, DP 3. QNH 1004. DATALINK DEP CLR AVAILABLE OR CONTACT TOWER 119 DECIMAL 980. END OF INFO D Departure ATIS 2026-12-03 06:17 UTC"
+    },
+    {
+      "icao": "EPPO",
+      "type": "DEPARTURE",
+      "info_letter": "M",
+      "issue_time": "0611Z",
+      "time": "0611Z",
+      "runway": "28",
+      "approach": "EXP M ARR ILS Y APCH FOR RWY 28",
+      "transition_level": "80",
+      "wind": "250 DEG, 6 KT",
+      "visibility": "TDZ 800 M",
+      "clouds": "OVC 200 FT",
+      "weather": "WX FBL FZDZ, FG",
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1031",
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "0611Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 250 DEG, 6 KT",
+          "direction_deg": 250,
+          "variable_direction": false,
+          "speed_kt": 6
+        },
+        "visibility": {
+          "raw": "VIS TDZ 800 M",
+          "meters": 800,
+          "or_more": false
+        },
+        "rvr": "RVR TDZ ABV 2000 M, MID ABV 2000 M, END ABV 2000 M",
+        "weather": "WX FBL FZDZ, FG",
+        "clouds": {
+          "raw": "CLD OVC 200 FT",
+          "layers": [
+            {
+              "cover": "OVC",
+              "base_ft": 200
+            }
+          ]
+        },
+        "qnh_hpa": 1031
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPPO ATIS M"
+        },
+        {
+          "key": "time",
+          "text": "TIME 0611"
+        },
+        {
+          "key": "approach",
+          "text": "EXP M ARR ILS Y APCH FOR RWY 28"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 28 CONDITION REPORT AT 0530"
+        },
+        {
+          "key": "other",
+          "text": "RCC 4, 4, 4, DOWNGRADED"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "other",
+          "text": "LOW VIS PROC CAT 2 IN OPS"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 250 DEG, 6 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 800 M"
+        },
+        {
+          "key": "rvr",
+          "text": "RVR TDZ ABV 2000 M, MID ABV 2000 M, END ABV 2000 M"
+        },
+        {
+          "key": "weather",
+          "text": "WX FBL FZDZ, FG"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD OVC 200 FT"
+        },
+        {
+          "key": "other",
+          "text": "T 0, DP MS 0"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1031"
+        },
+        {
+          "key": "other",
+          "text": "DATALINK DEP CLR AVAILABLE OR CONTACT DELIVERY 121 DECIMAL 805"
+        },
+        {
+          "key": "other",
+          "text": "END OF INFO M METAR METAR EPPO 100730Z 25007KT 3400 BR OVC002 03/03 Q1004 TAF TAF EPPO 100530Z 1006/1106 22005KT 2000 BR OVC002 TEMPO 1006/1008 1200 -RA BR OVC001 BECMG 1008/1010 6000 SCT008 BKN015 BECMG 1015/1018 18006KT 4000 -RA BR OVC006 TEMPO 1018/1101 2000 RA BR OVC003 BECMG 1101/1103 30012KT TEMPO 1101/1106 32015G25KT 2000 RA BR OVC004"
+        }
+      ],
+      "raw_text": "EPPO DEP ATIS M 0611Z EPPO ATIS M. TIME 0611. EXP M ARR ILS Y APCH FOR RWY 28. RWY 28 CONDITION REPORT AT 0530. RCC 4, 4, 4, DOWNGRADED. 1ST PART 100 %, WET. 2ND PART 100 %, WET. 3RD PART 100 %, WET. RWY REPORT END. TRANSITION LEVEL 80. LOW VIS PROC CAT 2 IN OPS. WIND 250 DEG, 6 KT. VIS TDZ 800 M. RVR TDZ ABV 2000 M, MID ABV 2000 M, END ABV 2000 M. WX FBL FZDZ, FG. CLD OVC 200 FT. T 0, DP MS 0. QNH 1031. DATALINK DEP CLR AVAILABLE OR CONTACT DELIVERY 121 DECIMAL 805. END OF INFO M METAR METAR EPPO 100730Z 25007KT 3400 BR OVC002 03/03 Q1004 TAF TAF EPPO 100530Z 1006/1106 22005KT 2000 BR OVC002 TEMPO 1006/1008 1200 -RA BR OVC001 BECMG 1008/1010 6000 SCT008 BKN015 BECMG 1015/1018 18006KT 4000 -RA BR OVC006 TEMPO 1018/1101 2000 RA BR OVC003 BECMG 1101/1103 30012KT TEMPO 1101/1106 32015G25KT 2000 RA BR OVC004"
+    }
+  ]
+}
