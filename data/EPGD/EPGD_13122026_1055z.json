@@ -1,0 +1,266 @@
+{
+  "airport": "EPGD",
+  "fetch_time_utc": "2026-12-13 14:59:03 UTC",
+  "reports": [
+    {
+      "icao": "EPGD",
+      "type": "ARRIVAL",
+      "info_letter": "Y",
+      "issue_time": "1055Z",
+      "time": "1055Z",
+      "runway": "29",
+      "approach": "EXP T ARR ILS APCH FOR RWY 29",
+      "transition_level": "80",
+      "wind": "260 DEG, 7 KT",
+      "visibility": "TDZ 10 KM OR MORE",
+      "clouds": "BKN 3600 FT",
+      "weather": null,
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1006",
+      "trend": null,
+      "remarks": "CAUTION: POSSIBLE GPS JAMMING AND SPOOFING",
+      "complete": false,
+      "details": {
+        "observation_time": "1055Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 260 DEG, 7 KT",
+          "direction_deg": 260,
+          "variable_direction": false,
+          "speed_kt": 7
+        },
+        "visibility": {
+          "raw": "VIS TDZ 10 KM OR MORE",
+          "meters": 10000,
+          "or_more": true
+        },
+        "clouds": {
+          "raw": "CLD BKN 3600 FT",
+          "layers": [
+            {
+              "cover": "BKN",
+              "base_ft": 3600
+            }
+          ]
+        },
+        "qnh_hpa": 1006
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPGD ATIS Y"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1055"
+        },
+        {
+          "key": "approach",
+          "text": "EXP T ARR ILS APCH FOR RWY 29"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 29 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "RUNWAY WIDTH 40 M"
+        },
+        {
+          "key": "other",
+          "text": "TWY MEDIUM TO POOR"
+        },
+        {
+          "key": "other",
+          "text": "WET ICE"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "remark",
+          "text": "CAUTION: POSSIBLE GPS JAMMING AND SPOOFING"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 260 DEG, 7 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 10 KM OR MORE"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD BKN 3600 FT"
+        },
+        {
+          "key": "other",
+          "text": "T MS 2, DP MS 4"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1006"
+        },
+        {
+          "key": "other",
+          "text": "ATC CLR AVAILABLE VIA DATALINK"
+        },
+        {
+          "key": "other",
+          "text": "GND IS OPERATING ON FREQ 131 DECIMAL 330"
+        },
+        {
+          "key": "other",
+          "text": "END OF ATIS Y Departure ATIS 2026-12-13 13:18 UTC"
+        }
+      ],
+      "raw_text": "EPGD ARR ATIS Y 1055Z EPGD ATIS Y. TIME 1055. EXP T ARR ILS APCH FOR RWY 29. RWY 29 RCC 5, 5, 5. 1ST PART, WET. 2ND PART, WET. 3RD PART, WET. RUNWAY WIDTH 40 M. TWY MEDIUM TO POOR. WET ICE. RWY REPORT END. TRANSITION LEVEL 80. CAUTION: POSSIBLE GPS JAMMING AND SPOOFING. WIND 260 DEG, 7 KT. VIS TDZ 10 KM OR MORE. CLD BKN 3600 FT. T MS 2, DP MS 4. QNH 1006. ATC CLR AVAILABLE VIA DATALINK. GND IS OPERATING ON FREQ 131 DECIMAL 330. END OF ATIS Y Departure ATIS 2026-12-13 13:18 UTC"
+    },
+    {
+      "icao": "EPGD",
+      "type": "DEPARTURE",
+      "info_letter": "F",
+      "issue_time": "1255Z",
+      "time": "1255Z",
+      "runway": "29",
+      "approach": "EXP T ARR ILS APCH FOR RWY 29",
+      "transition_level": "80",
+      "wind": "250 DEG, 6 KT",
+      "visibility": "TDZ 10 KM OR MORE",
+      "clouds": "BKN 3000 FT",
+      "weather": null,
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1006",
+      "trend": null,
+      "remarks": "CAUTION: POSSIBLE GPS JAMMING AND SPOOFING",
+      "complete": false,
+      "details": {
+        "observation_time": "1255Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 250 DEG, 6 KT",
+          "direction_deg": 250,
+          "variable_direction": false,
+          "speed_kt": 6
+        },
+        "visibility": {
+          "raw": "VIS TDZ 10 KM OR MORE",
+          "meters": 10000,
+          "or_more": true
+        },
+        "clouds": {
+          "raw": "CLD BKN 3000 FT",
+          "layers": [
+            {
+              "cover": "BKN",
+              "base_ft": 3000
+            }
+          ]
+        },
+        "qnh_hpa": 1006
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPGD ATIS F"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1255"
+        },
+        {
+          "key": "approach",
+          "text": "EXP T ARR ILS APCH FOR RWY 29"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 29 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "RUNWAY WIDTH 43 M"
+        },
+        {
+          "key": "other",
+          "text": "TWY MEDIUM WET ICE"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "remark",
+          "text": "CAUTION: POSSIBLE GPS JAMMING AND SPOOFING"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 250 DEG, 6 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 10 KM OR MORE"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD BKN 3000 FT"
+        },
+        {
+          "key": "other",
+          "text": "T MS 2, DP MS 4"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1006"
+        },
+        {
+          "key": "other",
+          "text": "ATC CLR AVAILABLE VIA DATALINK"
+        },
+        {
+          "key": "other",
+          "text": "GND IS NOT OPERATING CONTACT GDANSK TOWER"
+        },
+        {
+          "key": "other",
+          "text": "END OF ATIS F METAR METAR EPGD 131100Z 26008KT 9999 BKN036 M02/M04 Q1006 TAF TAF EPGD 130530Z 1306/1406 28010KT 9999 BKN020 TEMPO 1312/1317 1200 SHSN BKN002 BKN008CB PROB40 TEMPO 1400/1406 1200 SHSN BKN002 BKN008CB"
+        }
+      ],
+      "raw_text": "EPGD DEP ATIS F 1255Z EPGD ATIS F. TIME 1255. EXP T ARR ILS APCH FOR RWY 29. RWY 29 RCC 5, 5, 5. 1ST PART, WET. 2ND PART, WET. 3RD PART, WET. RUNWAY WIDTH 43 M. TWY MEDIUM WET ICE. RWY REPORT END. TRANSITION LEVEL 80. CAUTION: POSSIBLE GPS JAMMING AND SPOOFING. WIND 250 DEG, 6 KT. VIS TDZ 10 KM OR MORE. CLD BKN 3000 FT. T MS 2, DP MS 4. QNH 1006. ATC CLR AVAILABLE VIA DATALINK. GND IS NOT OPERATING CONTACT GDANSK TOWER. END OF ATIS F METAR METAR EPGD 131100Z 26008KT 9999 BKN036 M02/M04 Q1006 TAF TAF EPGD 130530Z 1306/1406 28010KT 9999 BKN020 TEMPO 1312/1317 1200 SHSN BKN002 BKN008CB PROB40 TEMPO 1400/1406 1200 SHSN BKN002 BKN008CB"
+    }
+  ]
+}
