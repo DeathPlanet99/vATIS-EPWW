@@ -1,0 +1,284 @@
+{
+  "airport": "EPWA",
+  "fetch_time_utc": "2026-12-14 23:23:02 UTC",
+  "reports": [
+    {
+      "icao": "EPWA",
+      "type": "ARRIVAL",
+      "info_letter": "M",
+      "issue_time": "2131Z",
+      "time": "2130Z",
+      "runway": "33",
+      "approach": "EXP U ARR ILS Z APCH FOR RWY 33",
+      "transition_level": "80",
+      "wind": "260 DEG, 7 KT",
+      "visibility": "TDZ 10 KM OR MORE",
+      "clouds": "BKN 1100 FT",
+      "weather": null,
+      "temperature": "-1",
+      "dewpoint": "-3",
+      "altimeter": "QNH 1021",
+      "trend": "NOSIG",
+      "remarks": "CAUTION; BIRD ACT; SEV ICING REPORTED BTN 2000 FT ALT AND FL 100",
+      "complete": true,
+      "details": {
+        "observation_time": "2130Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 260 DEG, 7 KT",
+          "direction_deg": 260,
+          "variable_direction": false,
+          "speed_kt": 7
+        },
+        "visibility": {
+          "raw": "VIS TDZ 10 KM OR MORE",
+          "meters": 10000,
+          "or_more": true
+        },
+        "clouds": {
+          "raw": "CLD BKN 1100 FT",
+          "layers": [
+            {
+              "cover": "BKN",
+              "base_ft": 1100
+            }
+          ]
+        },
+        "temperature_c": -1,
+        "dewpoint_c": -3,
+        "qnh_hpa": 1021,
+        "trend": "NOSIG"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA ARR M"
+        },
+        {
+          "key": "time",
+          "text": "TIME 2130"
+        },
+        {
+          "key": "approach",
+          "text": "EXP U ARR ILS Z APCH FOR RWY 33"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 33 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 260 DEG, 7 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 10 KM OR MORE"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD BKN 1100 FT"
+        },
+        {
+          "key": "temperature",
+          "text": "T MS 1"
+        },
+        {
+          "key": "dewpoint",
+          "text": "DP MS 3"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1021"
+        },
+        {
+          "key": "trend",
+          "text": "NOSIG"
+        },
+        {
+          "key": "remark",
+          "text": "CAUTION"
+        },
+        {
+          "key": "remark",
+          "text": "BIRD ACT"
+        },
+        {
+          "key": "remark",
+          "text": "SEV ICING REPORTED BTN 2000 FT ALT AND FL 100"
+        }
+      ],
+      "raw_text": "EPWA ARR ATIS M 2131Z EPWA ARR M. TIME 2130. EXP U ARR ILS Z APCH FOR RWY 33. RWY 33 RCC 5, 5, 5. 1ST PART, WET. 2ND PART, WET. 3RD PART, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 260 DEG, 7 KT. VIS TDZ 10 KM OR MORE. CLD BKN 1100 FT. T MS 1. DP MS 3. QNH 1021. NOSIG. CAUTION. BIRD ACT. SEV ICING REPORTED BTN 2000 FT ALT AND FL 100. END OF EPWA ARR M"
+    },
+    {
+      "icao": "EPWA",
+      "type": "DEPARTURE",
+      "info_letter": "V",
+      "issue_time": "2131Z",
+      "time": "2130Z",
+      "runway": "29, 33",
+      "approach": null,
+      "transition_level": "80",
+      "wind": "260 DEG, 8 KT",
+      "visibility": "MID 10 KM OR MORE",
+      "clouds": "BKN 1100 FT",
+      "weather": null,
+      "temperature": "-1",
+      "dewpoint": "-3",
+      "altimeter": "QNH 1021",
+      "trend": "NOSIG",
+      "remarks": "REPORT READY FOR START UP ON DELIVERY 1; 2; 1 DECIMAL 6; 0; 5; CAUTION; BIRD ACT; SEV ICING REPORTED BTN 2000 FT ALT AND FL 100",
+      "complete": true,
+      "details": {
+        "observation_time": "2130Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 260 DEG, 8 KT",
+          "direction_deg": 260,
+          "variable_direction": false,
+          "speed_kt": 8
+        },
+        "visibility": {
+          "raw": "VIS MID 10 KM OR MORE",
+          "meters": 10000,
+          "or_more": true
+        },
+        "clouds": {
+          "raw": "CLD BKN 1100 FT",
+          "layers": [
+            {
+              "cover": "BKN",
+              "base_ft": 1100
+            }
+          ]
+        },
+        "temperature_c": -1,
+        "dewpoint_c": -3,
+        "qnh_hpa": 1021,
+        "trend": "NOSIG"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA DEP V"
+        },
+        {
+          "key": "time",
+          "text": "TIME 2130"
+        },
+        {
+          "key": "runway",
+          "text": "DEP RWY 29"
+        },
+        {
+          "key": "runway",
+          "text": "ARR RWY 33, EXP U ARR ILS Z"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 29 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 260 DEG, 8 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS MID 10 KM OR MORE"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD BKN 1100 FT"
+        },
+        {
+          "key": "temperature",
+          "text": "T MS 1"
+        },
+        {
+          "key": "dewpoint",
+          "text": "DP MS 3"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1021"
+        },
+        {
+          "key": "trend",
+          "text": "NOSIG"
+        },
+        {
+          "key": "remark",
+          "text": "REPORT READY FOR START UP ON DELIVERY 1"
+        },
+        {
+          "key": "remark",
+          "text": "2"
+        },
+        {
+          "key": "remark",
+          "text": "1 DECIMAL 6"
+        },
+        {
+          "key": "remark",
+          "text": "0"
+        },
+        {
+          "key": "remark",
+          "text": "5"
+        },
+        {
+          "key": "remark",
+          "text": "CAUTION"
+        },
+        {
+          "key": "remark",
+          "text": "BIRD ACT"
+        },
+        {
+          "key": "remark",
+          "text": "SEV ICING REPORTED BTN 2000 FT ALT AND FL 100"
+        }
+      ],
+      "raw_text": "EPWA DEP ATIS V 2131Z EPWA DEP V. TIME 2130. DEP RWY 29. ARR RWY 33, EXP U ARR ILS Z. RWY 29 RCC 5, 5, 5. 1ST PART, WET. 2ND PART, WET. 3RD PART, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 260 DEG, 8 KT. VIS MID 10 KM OR MORE. CLD BKN 1100 FT. T MS 1. DP MS 3. QNH 1021. NOSIG. REPORT READY FOR START UP ON DELIVERY 1. 2. 1 DECIMAL 6. 0. 5. CAUTION. BIRD ACT. SEV ICING REPORTED BTN 2000 FT ALT AND FL 100. END OF EPWA DEP V"
+    }
+  ]
+}

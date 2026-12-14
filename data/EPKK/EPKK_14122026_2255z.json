@@ -1,0 +1,267 @@
+{
+  "airport": "EPKK",
+  "fetch_time_utc": "2026-12-14 23:23:02 UTC",
+  "reports": [
+    {
+      "icao": "EPKK",
+      "type": "ARRIVAL",
+      "info_letter": "L",
+      "issue_time": "2256Z",
+      "time": "2255Z",
+      "runway": "25",
+      "approach": "EXP G ARR FOR ILS APCH FOR RWY 25; AFTER DEP CONTACT APCH 121 DECIMAL 075",
+      "transition_level": "80",
+      "wind": "250 DEG, 8 KT",
+      "visibility": "TDZ 10 KM OR MORE",
+      "clouds": "BKN 3300 FT",
+      "weather": null,
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1024",
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "2255Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 250 DEG, 8 KT",
+          "direction_deg": 250,
+          "variable_direction": false,
+          "speed_kt": 8
+        },
+        "visibility": {
+          "raw": "VIS TDZ 10 KM OR MORE",
+          "meters": 10000,
+          "or_more": true
+        },
+        "clouds": {
+          "raw": "CLD BKN 3300 FT",
+          "layers": [
+            {
+              "cover": "BKN",
+              "base_ft": 3300
+            }
+          ]
+        },
+        "qnh_hpa": 1024
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPKK ATIS L"
+        },
+        {
+          "key": "time",
+          "text": "TIME 2255"
+        },
+        {
+          "key": "approach",
+          "text": "EXP G ARR FOR ILS APCH FOR RWY 25"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 25 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "RUNWAY WIDTH 55 M"
+        },
+        {
+          "key": "other",
+          "text": "RWY WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY CHEMICALLY TREATED"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "other",
+          "text": "MOD ICING REPORTED BTN 4000 FT AND 6000 FT ALT"
+        },
+        {
+          "key": "other",
+          "text": "SEV ICING FORECASTED ABV 2000 FT ALT"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 250 DEG, 8 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 10 KM OR MORE"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD BKN 3300 FT"
+        },
+        {
+          "key": "other",
+          "text": "T MS 2, DP MS 6"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1024"
+        },
+        {
+          "key": "approach",
+          "text": "AFTER DEP CONTACT APCH 121 DECIMAL 075"
+        },
+        {
+          "key": "other",
+          "text": "ATC CLR AVAILABLE VIA DATALINK OR CONTACT DELIVERY"
+        },
+        {
+          "key": "other",
+          "text": "END OF ATIS L Departure ATIS 2026-12-14 17:11 UTC"
+        }
+      ],
+      "raw_text": "EPKK ARR ATIS L 2256Z EPKK ATIS L. TIME 2255. EXP G ARR FOR ILS APCH FOR RWY 25. RWY 25 RCC 5, 5, 5. RUNWAY WIDTH 55 M. RWY WET. RWY CHEMICALLY TREATED. RWY REPORT END. TRANSITION LEVEL 80. MOD ICING REPORTED BTN 4000 FT AND 6000 FT ALT. SEV ICING FORECASTED ABV 2000 FT ALT. WIND 250 DEG, 8 KT. VIS TDZ 10 KM OR MORE. CLD BKN 3300 FT. T MS 2, DP MS 6. QNH 1024. AFTER DEP CONTACT APCH 121 DECIMAL 075. ATC CLR AVAILABLE VIA DATALINK OR CONTACT DELIVERY. END OF ATIS L Departure ATIS 2026-12-14 17:11 UTC"
+    },
+    {
+      "icao": "EPKK",
+      "type": "DEPARTURE",
+      "info_letter": "T",
+      "issue_time": "1657Z",
+      "time": "1656Z",
+      "runway": "25",
+      "approach": "EXP G ARR FOR ILS APCH FOR RWY 25; AFTER DEP CONTACT APCH 121 DECIMAL 075",
+      "transition_level": "80",
+      "wind": "270 DEG, 7 KT",
+      "visibility": "TDZ 10 KM OR MORE",
+      "clouds": "FEW 300 FT, CLD SCT 1600 FT, CLD BKN 2600 FT",
+      "weather": "WX FBL SN",
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1022",
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "1656Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 270 DEG, 7 KT",
+          "direction_deg": 270,
+          "variable_direction": false,
+          "speed_kt": 7
+        },
+        "visibility": {
+          "raw": "VIS TDZ 10 KM OR MORE",
+          "meters": 10000,
+          "or_more": true
+        },
+        "weather": "WX FBL SN",
+        "clouds": {
+          "raw": "CLD FEW 300 FT, CLD SCT 1600 FT, CLD BKN 2600 FT",
+          "layers": [
+            {
+              "cover": "FEW",
+              "base_ft": 300
+            },
+            {
+              "cover": "SCT",
+              "base_ft": 1600
+            },
+            {
+              "cover": "BKN",
+              "base_ft": 2600
+            }
+          ]
+        },
+        "qnh_hpa": 1022
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPKK ATIS T"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1656"
+        },
+        {
+          "key": "approach",
+          "text": "EXP G ARR FOR ILS APCH FOR RWY 25"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 25 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "RUNWAY WIDTH 55 M"
+        },
+        {
+          "key": "other",
+          "text": "RWY WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY CHEMICALLY TREATED"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "other",
+          "text": "MOD ICING REPORTED BTN 4000 FT AND 7000 FT ALT"
+        },
+        {
+          "key": "other",
+          "text": "SEV ICING FORECASTED ABV 2000 FT ALT"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 270 DEG, 7 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 10 KM OR MORE"
+        },
+        {
+          "key": "weather",
+          "text": "WX FBL SN"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD FEW 300 FT, CLD SCT 1600 FT, CLD BKN 2600 FT"
+        },
+        {
+          "key": "other",
+          "text": "T MS 2, DP MS 4"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1022"
+        },
+        {
+          "key": "approach",
+          "text": "AFTER DEP CONTACT APCH 121 DECIMAL 075"
+        },
+        {
+          "key": "other",
+          "text": "ATC CLR AVAILABLE VIA DATALINK OR CONTACT DELIVERY"
+        },
+        {
+          "key": "other",
+          "text": "END OF ATIS T METAR METAR EPKK 142230Z 25006KT 9999 OVC032 M02/M06 Q1023 TAF TAF EPKK 142030Z 1421/1521 25010KT 9999 BKN020 BECMG 1423/1502 VRB02KT 4500 BR TEMPO 1500/1508 1500 BR BKN003 BKN008 PROB30 TEMPO 1500/1508 0500 FZFG OVC001 BECMG 1508/1510 8000 BECMG 1515/1518 3500 BR BKN013 TEMPO 1515/1518 1200 -FZRADZ BR BKN006 BKN012 BECMG 1518/1521 2500 -DZRA BR BKN007 TEMPO 1518/1521 0500 -DZ FG BKN003"
+        }
+      ],
+      "raw_text": "EPKK DEP ATIS T 1657Z EPKK ATIS T. TIME 1656. EXP G ARR FOR ILS APCH FOR RWY 25. RWY 25 RCC 5, 5, 5. RUNWAY WIDTH 55 M. RWY WET. RWY CHEMICALLY TREATED. RWY REPORT END. TRANSITION LEVEL 80. MOD ICING REPORTED BTN 4000 FT AND 7000 FT ALT. SEV ICING FORECASTED ABV 2000 FT ALT. WIND 270 DEG, 7 KT. VIS TDZ 10 KM OR MORE. WX FBL SN. CLD FEW 300 FT, CLD SCT 1600 FT, CLD BKN 2600 FT. T MS 2, DP MS 4. QNH 1022. AFTER DEP CONTACT APCH 121 DECIMAL 075. ATC CLR AVAILABLE VIA DATALINK OR CONTACT DELIVERY. END OF ATIS T METAR METAR EPKK 142230Z 25006KT 9999 OVC032 M02/M06 Q1023 TAF TAF EPKK 142030Z 1421/1521 25010KT 9999 BKN020 BECMG 1423/1502 VRB02KT 4500 BR TEMPO 1500/1508 1500 BR BKN003 BKN008 PROB30 TEMPO 1500/1508 0500 FZFG OVC001 BECMG 1508/1510 8000 BECMG 1515/1518 3500 BR BKN013 TEMPO 1515/1518 1200 -FZRADZ BR BKN006 BKN012 BECMG 1518/1521 2500 -DZRA BR BKN007 TEMPO 1518/1521 0500 -DZ FG BKN003"
+    }
+  ]
+}
