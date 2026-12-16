@@ -13,7 +13,7 @@
       "atisType": "Arrival",
       "codeRange": {
         "low": "A",
-        "high": "Z"
+        "high": "M"
       },
       "atisFormat": {
         "observationTime": {
@@ -2677,7 +2677,7 @@
       "name": "Okecie",
       "atisType": "Departure",
       "codeRange": {
-        "low": "A",
+        "low": "N",
         "high": "Z"
       },
       "atisFormat": {
