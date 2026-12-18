@@ -1,0 +1,312 @@
+{
+  "airport": "EPWA",
+  "fetch_time_utc": "2026-12-18 08:29:41 UTC",
+  "reports": [
+    {
+      "icao": "EPWA",
+      "type": "ARRIVAL",
+      "info_letter": "B",
+      "issue_time": "0818Z",
+      "time": "0818Z",
+      "runway": "11",
+      "approach": "EXP N ARR ILS Z APCH FOR RWY 11",
+      "transition_level": "80",
+      "wind": "130 DEG, 4 KT",
+      "visibility": "TDZ 800 M",
+      "clouds": "BKN 200 FT",
+      "weather": "WX BCFG, BR",
+      "temperature": "0",
+      "dewpoint": "0",
+      "altimeter": "QNH 1016",
+      "trend": "TREND TEMPO VIS 600 M, FZFG",
+      "remarks": "CAUTION; BIRD ACT",
+      "complete": true,
+      "details": {
+        "observation_time": "0818Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 130 DEG, 4 KT",
+          "direction_deg": 130,
+          "variable_direction": false,
+          "speed_kt": 4
+        },
+        "visibility": {
+          "raw": "VIS TDZ 800 M",
+          "meters": 800,
+          "or_more": false
+        },
+        "rvr": "RVR TDZ 1100 M, MID 2000 M, END ABV 2000 M",
+        "weather": "WX BCFG, BR",
+        "clouds": {
+          "raw": "CLD BKN 200 FT",
+          "layers": [
+            {
+              "cover": "BKN",
+              "base_ft": 200
+            }
+          ]
+        },
+        "temperature_c": 0,
+        "dewpoint_c": 0,
+        "qnh_hpa": 1016,
+        "trend": "TREND TEMPO VIS 600 M, FZFG"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA ARR B"
+        },
+        {
+          "key": "time",
+          "text": "TIME 0818"
+        },
+        {
+          "key": "approach",
+          "text": "EXP N ARR ILS Z APCH FOR RWY 11"
+        },
+        {
+          "key": "other",
+          "text": "TWY Z 1 CLSD"
+        },
+        {
+          "key": "other",
+          "text": "LOW VIS PROC IN OPS"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 11 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 130 DEG, 4 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS TDZ 800 M"
+        },
+        {
+          "key": "rvr",
+          "text": "RVR TDZ 1100 M, MID 2000 M, END ABV 2000 M"
+        },
+        {
+          "key": "weather",
+          "text": "WX BCFG, BR"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD BKN 200 FT"
+        },
+        {
+          "key": "temperature",
+          "text": "T 0"
+        },
+        {
+          "key": "dewpoint",
+          "text": "DP MS 0"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1016"
+        },
+        {
+          "key": "trend",
+          "text": "TREND TEMPO VIS 600 M, FZFG"
+        },
+        {
+          "key": "remark",
+          "text": "CAUTION"
+        },
+        {
+          "key": "remark",
+          "text": "BIRD ACT"
+        }
+      ],
+      "raw_text": "EPWA ARR ATIS B 0818Z EPWA ARR B. TIME 0818. EXP N ARR ILS Z APCH FOR RWY 11. TWY Z 1 CLSD. LOW VIS PROC IN OPS. RWY 11 RCC 5, 5, 5. 1ST PART, WET. 2ND PART, WET. 3RD PART, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 130 DEG, 4 KT. VIS TDZ 800 M. RVR TDZ 1100 M, MID 2000 M, END ABV 2000 M. WX BCFG, BR. CLD BKN 200 FT. T 0. DP MS 0. QNH 1016. TREND TEMPO VIS 600 M, FZFG. CAUTION. BIRD ACT. END OF EPWA ARR B"
+    },
+    {
+      "icao": "EPWA",
+      "type": "DEPARTURE",
+      "info_letter": "T",
+      "issue_time": "0818Z",
+      "time": "0818Z",
+      "runway": "15, 11",
+      "approach": null,
+      "transition_level": "80",
+      "wind": "120 DEG, 3 KT",
+      "visibility": "MID 2000 M",
+      "clouds": "BKN 200 FT",
+      "weather": "WX BCFG, BR",
+      "temperature": "0",
+      "dewpoint": "0",
+      "altimeter": "QNH 1016",
+      "trend": "TREND TEMPO VIS 600 M, FZFG",
+      "remarks": "REPORT READY FOR START UP ON DELIVERY 1; 2; 1 DECIMAL 6; 0; 5; CAUTION; BIRD ACT",
+      "complete": true,
+      "details": {
+        "observation_time": "0818Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 120 DEG, 3 KT",
+          "direction_deg": 120,
+          "variable_direction": false,
+          "speed_kt": 3
+        },
+        "visibility": {
+          "raw": "VIS MID 2000 M",
+          "meters": 2000,
+          "or_more": false
+        },
+        "rvr": "RVR TDZ 2000 M, MID 2000 M, END 650 M",
+        "weather": "WX BCFG, BR",
+        "clouds": {
+          "raw": "CLD BKN 200 FT",
+          "layers": [
+            {
+              "cover": "BKN",
+              "base_ft": 200
+            }
+          ]
+        },
+        "temperature_c": 0,
+        "dewpoint_c": 0,
+        "qnh_hpa": 1016,
+        "trend": "TREND TEMPO VIS 600 M, FZFG"
+      },
+      "elements": [
+        {
+          "key": "ident",
+          "text": "EPWA DEP T"
+        },
+        {
+          "key": "time",
+          "text": "TIME 0818"
+        },
+        {
+          "key": "runway",
+          "text": "DEP RWY 15"
+        },
+        {
+          "key": "runway",
+          "text": "ARR RWY 11, EXP N ARR ILS Z"
+        },
+        {
+          "key": "other",
+          "text": "TWY Z 1 CLSD"
+        },
+        {
+          "key": "other",
+          "text": "LOW VIS PROC IN OPS"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 15 RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 120 DEG, 3 KT"
+        },
+        {
+          "key": "visibility",
+          "text": "VIS MID 2000 M"
+        },
+        {
+          "key": "rvr",
+          "text": "RVR TDZ 2000 M, MID 2000 M, END 650 M"
+        },
+        {
+          "key": "weather",
+          "text": "WX BCFG, BR"
+        },
+        {
+          "key": "clouds",
+          "text": "CLD BKN 200 FT"
+        },
+        {
+          "key": "temperature",
+          "text": "T 0"
+        },
+        {
+          "key": "dewpoint",
+          "text": "DP MS 0"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1016"
+        },
+        {
+          "key": "trend",
+          "text": "TREND TEMPO VIS 600 M, FZFG"
+        },
+        {
+          "key": "remark",
+          "text": "REPORT READY FOR START UP ON DELIVERY 1"
+        },
+        {
+          "key": "remark",
+          "text": "2"
+        },
+        {
+          "key": "remark",
+          "text": "1 DECIMAL 6"
+        },
+        {
+          "key": "remark",
+          "text": "0"
+        },
+        {
+          "key": "remark",
+          "text": "5"
+        },
+        {
+          "key": "remark",
+          "text": "CAUTION"
+        },
+        {
+          "key": "remark",
+          "text": "BIRD ACT"
+        }
+      ],
+      "raw_text": "EPWA DEP ATIS T 0818Z EPWA DEP T. TIME 0818. DEP RWY 15. ARR RWY 11, EXP N ARR ILS Z. TWY Z 1 CLSD. LOW VIS PROC IN OPS. RWY 15 RCC 5, 5, 5. 1ST PART, WET. 2ND PART, WET. 3RD PART, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 120 DEG, 3 KT. VIS MID 2000 M. RVR TDZ 2000 M, MID 2000 M, END 650 M. WX BCFG, BR. CLD BKN 200 FT. T 0. DP MS 0. QNH 1016. TREND TEMPO VIS 600 M, FZFG. REPORT READY FOR START UP ON DELIVERY 1. 2. 1 DECIMAL 6. 0. 5. CAUTION. BIRD ACT. END OF EPWA DEP T"
+    }
+  ]
+}
