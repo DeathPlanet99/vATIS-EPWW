@@ -1,0 +1,204 @@
+{
+  "airport": "EPPO",
+  "fetch_time_utc": "2026-12-19 14:21:37 UTC",
+  "reports": [
+    {
+      "icao": "EPPO",
+      "type": "ARRIVAL",
+      "info_letter": "F",
+      "issue_time": "1315Z",
+      "time": "1315Z",
+      "runway": "10",
+      "approach": "EXP T ARR RNP APCH FOR RWY 10",
+      "transition_level": "80",
+      "wind": "130 DEG, 3 KT",
+      "visibility": "CAVOK",
+      "clouds": "CAVOK",
+      "weather": null,
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1000",
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "1315Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 130 DEG, 3 KT",
+          "direction_deg": 130,
+          "variable_direction": false,
+          "speed_kt": 3
+        },
+        "cavok": true,
+        "qnh_hpa": 1000
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPPO ATIS F"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1315"
+        },
+        {
+          "key": "approach",
+          "text": "EXP T ARR RNP APCH FOR RWY 10"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 10 CONDITION REPORT AT 1140"
+        },
+        {
+          "key": "other",
+          "text": "RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 130 DEG, 3 KT"
+        },
+        {
+          "key": "cavok",
+          "text": "CAVOK"
+        },
+        {
+          "key": "other",
+          "text": "T 5, DP 2"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1000"
+        },
+        {
+          "key": "other",
+          "text": "DATALINK DEP CLR AVAILABLE OR CONTACT TOWER 119 DECIMAL 980"
+        },
+        {
+          "key": "other",
+          "text": "END OF INFO F Departure ATIS 2026-12-19 12:31 UTC"
+        }
+      ],
+      "raw_text": "EPPO ARR ATIS F 1315Z EPPO ATIS F. TIME 1315. EXP T ARR RNP APCH FOR RWY 10. RWY 10 CONDITION REPORT AT 1140. RCC 5, 5, 5. 1ST PART 100 %, WET. 2ND PART 100 %, WET. 3RD PART 100 %, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 130 DEG, 3 KT. CAVOK. T 5, DP 2. QNH 1000. DATALINK DEP CLR AVAILABLE OR CONTACT TOWER 119 DECIMAL 980. END OF INFO F Departure ATIS 2026-12-19 12:31 UTC"
+    },
+    {
+      "icao": "EPPO",
+      "type": "DEPARTURE",
+      "info_letter": "B",
+      "issue_time": "1227Z",
+      "time": "1225Z",
+      "runway": "28",
+      "approach": "EXP M ARR ILS Y APCH FOR RWY 28",
+      "transition_level": "80",
+      "wind": "110 DEG, 4 KT, VRB BTN 080 AND 200 DEG",
+      "visibility": "CAVOK",
+      "clouds": "CAVOK",
+      "weather": null,
+      "temperature": null,
+      "dewpoint": null,
+      "altimeter": "QNH 1000",
+      "trend": null,
+      "remarks": null,
+      "complete": false,
+      "details": {
+        "observation_time": "1225Z",
+        "transition_level": "80",
+        "wind": {
+          "raw": "WIND 110 DEG, 4 KT, VRB BTN 080 AND 200 DEG",
+          "direction_deg": 110,
+          "variable_direction": false,
+          "speed_kt": 4
+        },
+        "cavok": true,
+        "qnh_hpa": 1000
+      },
+      "elements": [
+        {
+          "key": "other",
+          "text": "EPPO ATIS B"
+        },
+        {
+          "key": "time",
+          "text": "TIME 1225"
+        },
+        {
+          "key": "approach",
+          "text": "EXP M ARR ILS Y APCH FOR RWY 28"
+        },
+        {
+          "key": "runway",
+          "text": "RWY 28 CONDITION REPORT AT 1140"
+        },
+        {
+          "key": "other",
+          "text": "RCC 5, 5, 5"
+        },
+        {
+          "key": "other",
+          "text": "1ST PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "2ND PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "3RD PART 100 %, WET"
+        },
+        {
+          "key": "other",
+          "text": "RWY REPORT END"
+        },
+        {
+          "key": "transition_level",
+          "text": "TRANSITION LEVEL 80"
+        },
+        {
+          "key": "wind",
+          "text": "WIND 110 DEG, 4 KT, VRB BTN 080 AND 200 DEG"
+        },
+        {
+          "key": "cavok",
+          "text": "CAVOK"
+        },
+        {
+          "key": "other",
+          "text": "T 4, DP 2"
+        },
+        {
+          "key": "qnh",
+          "text": "QNH 1000"
+        },
+        {
+          "key": "other",
+          "text": "DATALINK DEP CLR AVAILABLE OR CONTACT TOWER 119 DECIMAL 980"
+        },
+        {
+          "key": "other",
+          "text": "END OF INFO B METAR METAR EPPO 191300Z 14003KT CAVOK 05/02 Q1000 TAF TAF EPPO 191130Z 1912/2012 15004KT 7000 NSC BECMG 1914/1917 1200 BR BECMG 1918/1921 0400 FG OVC001 TEMPO 1918/2009 0100 FG BECMG 2009/2012 8000 BKN004"
+        }
+      ],
+      "raw_text": "EPPO DEP ATIS B 1227Z EPPO ATIS B. TIME 1225. EXP M ARR ILS Y APCH FOR RWY 28. RWY 28 CONDITION REPORT AT 1140. RCC 5, 5, 5. 1ST PART 100 %, WET. 2ND PART 100 %, WET. 3RD PART 100 %, WET. RWY REPORT END. TRANSITION LEVEL 80. WIND 110 DEG, 4 KT, VRB BTN 080 AND 200 DEG. CAVOK. T 4, DP 2. QNH 1000. DATALINK DEP CLR AVAILABLE OR CONTACT TOWER 119 DECIMAL 980. END OF INFO B METAR METAR EPPO 191300Z 14003KT CAVOK 05/02 Q1000 TAF TAF EPPO 191130Z 1912/2012 15004KT 7000 NSC BECMG 1914/1917 1200 BR BECMG 1918/1921 0400 FG OVC001 TEMPO 1918/2009 0100 FG BECMG 2009/2012 8000 BKN004"
+    }
+  ]
+}
